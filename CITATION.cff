@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "Reference model and experiments for the security analysis of dynamic topic-based security levels in MQTT"
-version: 1.0.0
-date-released: 2026-11-23
+version: 1.0.2
+date-released: 2026-11-29
 license: MIT
 authors:
   - given-names: "Fazel"
