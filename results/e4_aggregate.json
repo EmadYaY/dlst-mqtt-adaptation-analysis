@@ -1,0 +1,27 @@
+{
+ "runs": 3,
+ "hmac_sha224_64B_us": {
+  "median_of_runs": 4.442699999344768,
+  "spread_pct": 14.61980115710923
+ },
+ "aes256_ctr_64B_us": {
+  "median_of_runs": 6.424150000384543,
+  "spread_pct": 5.769622828840972
+ },
+ "ecdsa_secp192r1_sign_us": {
+  "median_of_runs": 262.30333334145445,
+  "spread_pct": 2.5814690892054157
+ },
+ "ecdsa_secp192r1_verify_us": {
+  "median_of_runs": 246.43699999918073,
+  "spread_pct": 2.302797276370276
+ },
+ "ecdsa_secp256r1_sign_us": {
+  "median_of_runs": 31.53833332665575,
+  "spread_pct": 4.789518651459736
+ },
+ "ecdsa_secp256r1_verify_us": {
+  "median_of_runs": 69.69266665691976,
+  "spread_pct": 2.1167053639023248
+ }
+}

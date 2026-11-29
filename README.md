@@ -13,6 +13,8 @@ The code is a reference model of the scheme DLST-MQTT (De Rango, Spina, Iera, Fu
 | `exp_downgrade.py` | E2: load-driven downgrade simulation, and E2b: threshold check against the closed form |
 | `exp_forgery.py` | E3: forged level-change messages, with and without the publisher signature |
 | `exp_overhead.py` | E4: micro-benchmarks of the primitives |
+| `figures.py` | Draws both figures of the paper from `results/e2_downgrade.json` only |
+| `aggregate_e4.py` | Median of the three E4 timing runs (Table VIII) |
 | `run_all.py` | Runs E1 to E4 and writes `results/` and the two figures |
 | `tests/test_model.py` | Seven sanity tests |
 | `results/` | Output of the runs used in the paper. `results/e4_runs/` holds three timing runs on the test host |
@@ -31,7 +33,7 @@ E1 to E3 are seeded and reproduce the numbers in the paper exactly. E4 reports t
 
 ## Test host of the reported timings
 
-Intel Core i7-8750H (2.2 GHz, 6 cores), Windows 10 (build 22631), Python 3.15, cryptography 50.0.2. Three runs, in `results/e4_runs/`.
+Intel Core i7-8750H (2.2 GHz, 6 cores), Windows 10 (build 22631), Python 3.15, cryptography 50.0.2. Three runs of `python exp_overhead.py`, stored in `results/e4_runs/`; each run reports the median of seven repetition means per primitive. `python aggregate_e4.py` takes the median of the three run values (Table VIII of the paper) and writes `results/e4_aggregate.json`. `results/e4_overhead.json` is one single run.
 
 ## License
 
